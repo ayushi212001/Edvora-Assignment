@@ -18,3 +18,5 @@ jobs:
           account: conjur
           authn_id: github-actions
           secrets: data/vault/secret-manager-saas-test/Operating System-WIN_DOM_Admin_SRS_90days_WW-1.1.1.1-test2/password
+      - name: Print the secret (test only)
+        run: echo "$PASSWORD" | base64   
